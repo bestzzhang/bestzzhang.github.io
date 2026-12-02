@@ -23,7 +23,8 @@ This webpage is last updated on **2026/11/01.**
     </a>
     <div class="project__body">
       <h3 class="project__title">
-        MotionMem: Future Trajectory Forecasting as Dynamic Memory for Video Generation
+        MotionCast: Motion Forecasting
+        for Dynamic Memory in Real-Time World Models
       </h3>
       <p class="project__authors">
         <strong><ins>Zhiyuan Zhang</ins></strong>,
@@ -31,11 +32,12 @@ This webpage is last updated on **2026/11/01.**
         Yansong Qu,
         Quanjian Song,
         Zesong Yang,
+        Anbang Wang,
         Yuhao Liu,
         Jing Liao
       </p>
       <p class="project__links">
-        <a class="pill" href="https://bestzzhang.github.io/MotionMem/">Project Page</a>
+        <a class="pill" href="https://bestzzhang.github.io/MotionCast/">Project Page</a>
       </p>
     </div>
   </div>
